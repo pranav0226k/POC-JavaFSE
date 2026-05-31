@@ -1,0 +1,125 @@
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: rgba(240,240,240,0.9);
+}
+
+/* Welcome Banner */
+#welcomeBanner {
+    background: linear-gradient(to right,
+                #007BFF,
+                #00C6FF);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Highlight Class */
+.highlight {
+    background-color: yellow;
+    font-weight: bold;
+}
+
+/* Navigation */
+nav {
+    margin: 20px 0;
+}
+
+nav a {
+    text-decoration: none;
+    margin-right: 15px;
+    color: blue;
+}
+
+nav a:hover {
+    color: red;
+}
+
+/* Event Images */
+.eventImage {
+    border: 3px solid black;
+    border-radius: 10px;
+}
+
+/* Section Headings */
+
+h2 {
+    color: #003366;
+    margin-bottom: 10px;
+}
+
+/* Paragraph Styling */
+
+p {
+    line-height: 1.8;
+    letter-spacing: 1px;
+}
+
+/* Table Styling */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    margin-top: 20px;
+}
+
+th,
+td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+tr:nth-child(even) {
+    background-color: #dddddd;
+}
+
+/* Form Styling */
+
+form {
+    border: 2px solid gray;
+    padding: 20px;
+    width: 400px;
+    margin-top: 20px;
+}
+
+/* Input Focus */
+
+input:focus,
+textarea:focus {
+    outline: 3px solid blue;
+}
+
+/* Multi Column Example */
+.newsArticle {
+    column-count: 2;
+    column-gap: 30px;
+    column-rule: 1px solid gray;
+}
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    img {
+        width: 100%;
+    }
+
+    body {
+        font-size: 14px;
+    }
+
+}
+

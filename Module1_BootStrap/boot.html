@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bootstrap 5 Complete Exercises</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <div class="container-fluid bg-dark text-white text-center p-4">
+        <h1 class="display-4">Bootstrap 5 Exercises</h1>
+        <p class="lead">Complete Practice File</p>
+    </div>
+
+    <!-- ================= GRID SYSTEM ================= -->
+    <div class="container mt-5">
+
+        <h2 class="text-primary mb-4">Responsive Grid Layout</h2>
+
+        <div class="row g-3">
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="bg-primary text-white p-4 text-center">
+                    Column 1
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="bg-success text-white p-4 text-center">
+                    Column 2
+                </div>
+            </div>
+
+            <div class="col-12 col-md-12 col-lg-4">
+                <div class="bg-danger text-white p-4 text-center">
+                    Column 3
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ================= SIDEBAR LAYOUT ================= -->
+    <div class="container mt-5">
+
+        <h2 class="text-primary mb-4">Sidebar Layout</h2>
+
+        <div class="row">
+
+            <div class="col-md-3 bg-dark text-white p-4">
+                Sidebar
+            </div>
+
+            <div class="col-md-9 bg-light p-4">
+                Main Content Area
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ================= FLEXBOX ================= -->
+    <div class="container mt-5">
+
+        <h2 class="text-primary mb-4">Flexbox Utilities</h2>
+
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-center bg-info p-4">
+
+            <h4>Logo</h4>
+
+            <div>
+                <button class="btn btn-light m-1">Home</button>
+                <button class="btn btn-light m-1">About</button>
+                <button class="btn btn-light m-1">Contact</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ================= TYPOGRAPHY ================= -->
+    <div class="container mt-5">
+
+        <h2 class="text-primary mb-4">Typography</h2>
+
+        <h1 class="display-1">Display Heading</h1>
+
+        <p class="lead">
+            This is a lead paragraph using Bootstrap typography.
+        </p>
+
+        <p class="text-muted">
+            Muted text example.
+        </p>
+
+        <p class="fw-bold">
+            Bold text example.
+        </p>
+
+        <p class="text-uppercase">
+            uppercase text
+        </p>
+
+        <p class="text-lowercase">
+            LOWERCASE TEXT
+        </p>
+
+        <p class="text-capitalize">
+            capitalize every word
+        </p>
+
+    </div>
+
+    <!-- ================= FORMS ================= -->
+    <div class="container mt-5">
+
+        <h2 class="text-primary mb-4">Registration Form</h2>
+
+        <form>
+
+            <div class="mb-3">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-control">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control">
+            </div>
+
+            <div class="input-group mb-3">
+                <span class="input-group-text">@</span>
+                <input type="text" class="form-control" placeholder="Username">
+            </div>
+
+            <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox">
+                <label class="form-check-label">
+                    Accept Terms & Conditions
+                </label>
+            </div>
+
+            <button class="btn btn-primary">
+                Register
+            </button>
+
+        </form>
+    </div>
+
+    <!-- ================= LOGIN FORM ================= -->
+    <div class="container mt-5">
+
+        <h2 class="text-primary mb-4">Login Form</h2>
+
+        <form>
+
+            <div class="form-floating mb-3">
+                <input type="email" class="form-control" placeholder="Email">
+                <label>Email Address</label>
+            </div>
+
+            <div class="form-floating mb-3">
+                <input type="password" class="form-control" placeholder="Password">
+                <label>Password</label>
+            </div>
+
+            <button class="btn btn-success">
+                Login
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- ================= BUTTONS ================= -->
+    <div class="container mt-5">
+
+        <h2 class="text-primary mb-4">Buttons</h2>
+
+        <button class="btn btn-primary">Primary</button>
+        <button class="btn btn-secondary">Secondary</button>
+        <button class="btn btn-success">Success</button>
+        <button class="btn btn-danger">Danger</button>
+        <button class="btn btn-warning">Warning</button>
+        <button class="btn btn-info">Info</button>
+        <button class="btn btn-outline-dark">Outline</button>
+
+        <hr>
+
+        <div class="btn-group">
+
+            <button class="btn btn-dark">Left</button>
+            <button class="btn btn-dark">Middle</button>
+            <button class="btn btn-dark">Right</button>
+
+        </div>
+
+    </div>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mt-5">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#">
+                MySite
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav me-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+
+                </ul>
+
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search">
+                    <button class="btn btn-success">
+                        Search
+                    </button>
+                </form>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- ================= NAV TABS ================= -->
+    <div class="container mt-5">
+
+        <h2 class="text-primary mb-4">Navigation Tabs & Pills</h2>
+
+        <ul class="nav nav-tabs mb-3">
+
+            <li class="nav-item">
+                <a class="nav-link active" href="#">Tab 1</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#">Tab 2</a>
+            </li>
+
+        </ul>
+
+        <ul class="nav nav-pills">
+
+            <li class="nav-item">
+                <a class="nav-link active" href="#">Home</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#">Profile</a>
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- ================= CARDS ================= -->
+    <div class="container mt-5">
+
+        <h2 class="text-primary mb-4">Profile Card</h2>
+
+        <div class="card" style="width: 18rem;">
+
+            <img src="https://via.placeholder.com/300x200" class="card-img-top">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    John Doe
+                </h5>
+
+                <p class="card-text">
+                    Frontend Developer
+                </p>
+
+                <button class="btn btn-primary">
+                    Follow
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= MEDIA OBJECT ================= -->
+    <div class="container mt-5">
+
+        <h2 class="text-primary mb-4">Media Object</h2>
+
+        <div class="d-flex">
+
+            <img src="https://via.placeholder.com/100"
+                class="me-3 rounded">
+
+            <div>
+
+                <h5>User Name</h5>
+
+                <p>
+                    This is an example of media object layout using flexbox.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= SPACING UTILITIES ================= -->
+    <div class="container mt-5">
+
+        <h2 class="text-primary mb-4">Spacing Utilities</h2>
+
+        <div class="m-3 p-3 bg-primary text-white">
+            Margin and Padding Example
+        </div>
+
+        <div class="mt-4 py-5 bg-success text-white text-center">
+            Vertical Padding Example
+        </div>
+
+    </div>
+
+    <!-- ================= PRICING SECTION ================= -->
+    <div class="container py-5">
+
+        <h2 class="text-primary mb-4 text-center">
+            Pricing Plans
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="card p-4 text-center">
+
+                    <h3>Basic</h3>
+
+                    <h4>$10</h4>
+
+                    <button class="btn btn-primary">
+                        Buy
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card p-4 text-center">
+
+                    <h3>Standard</h3>
+
+                    <h4>$20</h4>
+
+                    <button class="btn btn-success">
+                        Buy
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card p-4 text-center">
+
+                    <h3>Premium</h3>
+
+                    <h4>$30</h4>
+
+                    <button class="btn btn-danger">
+                        Buy
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= DASHBOARD COLORS ================= -->
+    <div class="container mb-5">
+
+        <h2 class="text-primary mb-4">Dashboard Colors</h2>
+
+        <div class="row g-3">
+
+            <div class="col-md-3">
+                <div class="bg-primary text-white p-4 text-center">
+                    Sales
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="bg-warning text-dark p-4 text-center">
+                    Revenue
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="bg-success text-white p-4 text-center">
+                    Users
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="bg-danger text-white p-4 text-center">
+                    Alerts
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

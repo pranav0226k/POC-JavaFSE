@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Debugging Example</title>
+</head>
+
+<body>
+    <h2>Debugging Demo</h2>
+    <button onclick="calculate()">
+        Click Me
+    </button>
+
+    <script>
+        console.log("Script Loaded Successfully");
+        function calculate() {
+            let a = 10;
+            let b = 20;
+            let total = a + b;
+            console.log("Total =", total);
+            debugger;
+            alert("Check Console and Breakpoints");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Event Handling</title>
+</head>
+
+<body>
+
+    <h2>Event Feedback</h2>
+    <label>Phone Number:</label><br>
+    <input type="text"
+           id="phone"
+           onblur="validatePhone()">
+    <br><br>
+
+    <label>Select Event:</label><br>
+    <select onchange="showFee(this.value)">
+
+        <option value="">Select Event</option>
+        <option value="100">Music Show</option>
+        <option value="200">Sports Event</option>
+        <option value="300">Food Festival</option>
+    </select>
+
+    <p id="fee"></p>
+    <button onclick="showConfirmation()">
+        Submit
+    </button>
+
+    <br><br>
+    <img src="https://via.placeholder.com/200"
+         ondblclick="enlargeImage(this)"
+         width="200">
+    <br><br>
+
+    <textarea id="feedback"
+              onkeyup="countCharacters()"></textarea>
+    <p>Character Count: <span id="count">0</span></p>
+
+    <script>
+        function validatePhone() {
+            let phone = document.getElementById("phone").value;
+            if(phone.length < 10) {
+                alert("Invalid Phone Number");
+            }
+        }
+
+        function showFee(value) {
+            document.getElementById("fee").innerHTML = "Event Fee: ₹" + value;
+        }
+
+        function showConfirmation() {
+            alert("Feedback Submitted");
+        }
+
+        function enlargeImage(img) {
+            img.style.width = "300px";
+        }
+
+        function countCharacters() {
+            let text = document.getElementById("feedback").value;
+            document.getElementById("count").innerHTML = text.length;
+        }
+    </script>
+</body>
+</html>

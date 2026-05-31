@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Local Storage Example</title>
+
+</head>
+
+<body>
+
+    <h2>Select Preferred Event</h2>
+
+    <select id="eventType">
+
+        <option value="">Select Event</option>
+        <option value="Music">Music Show</option>
+        <option value="Sports">Sports Event</option>
+        <option value="Food">Food Festival</option>
+
+    </select>
+
+    <br><br>
+
+    <button onclick="savePreference()">
+        Save Preference
+    </button>
+
+    <button onclick="clearPreferences()">
+        Clear Preferences
+    </button>
+
+    <script>
+        window.onload = function() {
+            let saved = localStorage.getItem("event");
+            if(saved) {
+                document.getElementById("eventType").value = saved;
+            }
+        }
+        function savePreference() {
+            let value = document.getElementById("eventType").value;
+            localStorage.setItem("event", value);
+            alert("Preference Saved");
+        }
+        function clearPreferences() {
+            localStorage.clear();
+            sessionStorage.clear();
+            alert("Preferences Cleared");
+        }
+    </script>
+</body>
+</html>

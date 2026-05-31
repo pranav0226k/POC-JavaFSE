@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Video Invite</title>
+</head>
+<body onbeforeunload="return warningMessage()">
+    <h2>Event Promo Video</h2>
+    <video width="400"
+           controls
+           oncanplay="videoReady()">
+        <source src="sample.mp4" type="video/mp4">
+    </video>
+    <p id="message"></p>
+
+    <script>
+        function videoReady() {
+            document.getElementById("message").innerHTML = "Video ready to play";
+        }
+
+        function warningMessage() {
+            return "Your form is unfinished";
+        }
+    </script>
+</body>
+</html>
